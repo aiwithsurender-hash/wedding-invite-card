@@ -1,0 +1,296 @@
+{
+  "haldi": {
+    "file": "haldi.webp",
+    "width": 360,
+    "height": 250,
+    "baseline": 242
+  },
+  "mehendi": {
+    "file": "mehendi.webp",
+    "width": 300,
+    "height": 196,
+    "baseline": 189
+  },
+  "dholak": {
+    "file": "dholak.webp",
+    "width": 300,
+    "height": 238,
+    "baseline": 232
+  },
+  "dhol": {
+    "file": "dhol.webp",
+    "width": 329,
+    "height": 310,
+    "baseline": 304
+  },
+  "mandap": {
+    "file": "mandap.webp",
+    "width": 360,
+    "height": 357,
+    "baseline": 351
+  },
+  "chandelier": {
+    "file": "chandelier.webp",
+    "width": 272,
+    "height": 360,
+    "baseline": 353
+  },
+  "rings": {
+    "file": "rings.webp",
+    "width": 360,
+    "height": 209,
+    "baseline": 203
+  },
+  "mare": {
+    "file": "mare.webp",
+    "width": 279,
+    "height": 300,
+    "baseline": 295
+  },
+  "houses": {
+    "file": "houses.webp",
+    "width": 240,
+    "height": 192,
+    "baseline": 187
+  },
+  "citygate": {
+    "file": "citygate.webp",
+    "width": 225,
+    "height": 240,
+    "baseline": 234
+  },
+  "station": {
+    "file": "station.webp",
+    "width": 240,
+    "height": 232,
+    "baseline": 226
+  },
+  "stall": {
+    "file": "stall.webp",
+    "width": 240,
+    "height": 221,
+    "baseline": 215
+  },
+  "lake": {
+    "file": "lake.webp",
+    "width": 240,
+    "height": 152,
+    "baseline": 146
+  },
+  "gulmohar": {
+    "file": "gulmohar.webp",
+    "width": 240,
+    "height": 202,
+    "baseline": 196
+  },
+  "tree": {
+    "file": "tree.webp",
+    "width": 236,
+    "height": 240,
+    "baseline": 235
+  },
+  "well": {
+    "file": "well.webp",
+    "width": 229,
+    "height": 240,
+    "baseline": 233
+  },
+  "camel": {
+    "file": "camel.webp",
+    "width": 240,
+    "height": 238,
+    "baseline": 232
+  },
+  "groom": {
+    "file": "groom.webp",
+    "width": 204,
+    "height": 260,
+    "baseline": 256
+  },
+  "drummer": {
+    "file": "drummer.webp",
+    "width": 159,
+    "height": 260,
+    "baseline": 255
+  },
+  "dancer-man": {
+    "file": "dancer-man.webp",
+    "width": 136,
+    "height": 260,
+    "baseline": 255
+  },
+  "dancer-woman": {
+    "file": "dancer-woman.webp",
+    "width": 176,
+    "height": 260,
+    "baseline": 256
+  },
+  "trumpeter": {
+    "file": "trumpeter.webp",
+    "width": 157,
+    "height": 260,
+    "baseline": 256
+  },
+  "lampbearer": {
+    "file": "lampbearer.webp",
+    "width": 109,
+    "height": 260,
+    "baseline": 256
+  },
+  "venue-gate": {
+    "file": "venue-gate.webp",
+    "width": 560,
+    "height": 414,
+    "baseline": 409
+  },
+  "toran": {
+    "file": "toran.webp",
+    "width": 294,
+    "height": 118,
+    "baseline": 111
+  },
+  "bell": {
+    "file": "bell.webp",
+    "width": 111,
+    "height": 200,
+    "baseline": 196
+  },
+  "diya-lit": {
+    "file": "diya-lit.webp",
+    "width": 131,
+    "height": 104,
+    "baseline": 98
+  },
+  "diya-unlit": {
+    "file": "diya-unlit.webp",
+    "width": 143,
+    "height": 86,
+    "baseline": 81
+  },
+  "compass": {
+    "file": "compass.webp",
+    "width": 174,
+    "height": 200,
+    "baseline": 191
+  },
+  "envelope": {
+    "file": "envelope.webp",
+    "width": 766,
+    "height": 595,
+    "baseline": 589
+  },
+  "seal": {
+    "file": "seal.webp",
+    "width": 173,
+    "height": 174,
+    "baseline": 164
+  },
+  "jharokha": {
+    "file": "jharokha.webp",
+    "width": 620,
+    "height": 1058,
+    "baseline": 1052
+  },
+  "window": {
+    "file": "window.webp",
+    "width": 408,
+    "height": 706,
+    "baseline": 700
+  },
+  "shutter-l": {
+    "file": "shutter-l.webp",
+    "width": 173,
+    "height": 578,
+    "baseline": 572
+  },
+  "shutter-r": {
+    "file": "shutter-r.webp",
+    "width": 160,
+    "height": 578,
+    "baseline": 571
+  },
+  "court-night": {
+    "file": "court-night.webp",
+    "width": 620,
+    "height": 1055,
+    "baseline": 1050
+  },
+  "flatlay": {
+    "file": "flatlay.webp",
+    "width": 736,
+    "height": 1342,
+    "baseline": 1342
+  },
+  "petal-a": {
+    "file": "petal-a.webp",
+    "width": 64,
+    "height": 69,
+    "baseline": 62
+  },
+  "petal-b": {
+    "file": "petal-b.webp",
+    "width": 64,
+    "height": 56,
+    "baseline": 49
+  },
+  "toran-lush": {
+    "file": "toran-lush.webp",
+    "width": 820,
+    "height": 367,
+    "baseline": 361
+  },
+  "toran-door": {
+    "file": "toran-door.webp",
+    "width": 1290,
+    "height": 556,
+    "baseline": 534
+  },
+  "div-marigold": {
+    "file": "div-marigold.webp",
+    "width": 600,
+    "height": 127,
+    "baseline": 121
+  },
+  "div-paisley": {
+    "file": "div-paisley.webp",
+    "width": 600,
+    "height": 87,
+    "baseline": 82
+  },
+  "div-jaali": {
+    "file": "div-jaali.webp",
+    "width": 600,
+    "height": 56,
+    "baseline": 50
+  },
+  "div-jasmine-bell": {
+    "file": "div-jasmine-bell.webp",
+    "width": 600,
+    "height": 95,
+    "baseline": 90
+  },
+  "shutter-sage-l": {
+    "file": "shutter-sage-l.webp",
+    "width": 156,
+    "height": 520,
+    "baseline": 514
+  },
+  "shutter-sage-r": {
+    "file": "shutter-sage-r.webp",
+    "width": 141,
+    "height": 520,
+    "baseline": 514
+  },
+  "shutter-honey-l": {
+    "file": "shutter-honey-l.webp",
+    "width": 157,
+    "height": 520,
+    "baseline": 513
+  },
+  "shutter-honey-r": {
+    "file": "shutter-honey-r.webp",
+    "width": 140,
+    "height": 520,
+    "baseline": 514
+  }
+}

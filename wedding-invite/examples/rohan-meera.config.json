@@ -1,0 +1,327 @@
+{
+  "lang": "hi",
+  "couple": {
+    "groom": {
+      "hi": "रोहन",
+      "en": "Rohan"
+    },
+    "bride": {
+      "hi": "मीरा",
+      "en": "Meera"
+    }
+  },
+  "parents": {
+    "groom": {
+      "hi": "श्रीमती सुनीता एवं श्री राजेश शर्मा के सुपुत्र",
+      "en": "Son of Smt. Sunita & Shri Rajesh Sharma"
+    },
+    "bride": {
+      "hi": "श्रीमती कविता एवं श्री अनिल वर्मा की सुपुत्री",
+      "en": "Daughter of Smt. Kavita & Shri Anil Verma"
+    }
+  },
+  "families": {
+    "hi": "शर्मा एवं वर्मा परिवार",
+    "en": "The Sharma & Verma families"
+  },
+  "from": {
+    "hi": "शर्मा एवं वर्मा परिवार की ओर से",
+    "en": "With love from the Sharma & Verma families"
+  },
+  "date": {
+    "iso": "2026-12-11T19:00:00+05:30",
+    "day": 11,
+    "month": 12,
+    "year": 2026,
+    "hour": 19,
+    "minute": 0
+  },
+  "city": {
+    "hi": "जयपुर",
+    "en": "Jaipur"
+  },
+  "venue": {
+    "name": {
+      "hi": "गुलमोहर बाग़",
+      "en": "Gulmohar Bagh"
+    },
+    "mapsDestination": "Gulmohar Bagh, Jaipur"
+  },
+  "landmarks": [
+    {
+      "hi": "रेलवे स्टेशन",
+      "en": "Railway station"
+    },
+    {
+      "hi": "पुराना बाज़ार",
+      "en": "Old bazaar"
+    },
+    {
+      "hi": "झील",
+      "en": "The lake"
+    }
+  ],
+  "functions": [
+    {
+      "id": "haldi",
+      "icon": "haldi",
+      "date": "2026-12-09",
+      "colour": "#F2C94C",
+      "name": {
+        "hi": "हल्दी",
+        "en": "Haldi"
+      },
+      "time": {
+        "hi": "सुबह 10:00 बजे",
+        "en": "10:00 AM"
+      },
+      "dress": {
+        "hi": "कुछ भी पीला",
+        "en": "Something yellow"
+      },
+      "tags": [
+        {
+          "hi": "ढोल",
+          "en": "Dhol"
+        },
+        {
+          "hi": "फूलों की होली",
+          "en": "Flower Holi"
+        }
+      ],
+      "fun": {
+        "hi": "पीला पहनकर आइए, हल्दी के रंग में रंग जाइए!",
+        "en": "Wear yellow and come ready to be coloured in haldi!"
+      }
+    },
+    {
+      "id": "mehendi",
+      "icon": "mehendi",
+      "date": "2026-12-09",
+      "colour": "#6FCF97",
+      "name": {
+        "hi": "मेहंदी",
+        "en": "Mehendi"
+      },
+      "time": {
+        "hi": "शाम 4:00 बजे",
+        "en": "4:00 PM"
+      },
+      "dress": {
+        "hi": "हरा या फूलों वाला",
+        "en": "Green or floral"
+      },
+      "tags": [
+        {
+          "hi": "मेहंदी",
+          "en": "Mehendi"
+        },
+        {
+          "hi": "चाट",
+          "en": "Chaat"
+        }
+      ],
+      "fun": {
+        "hi": "मेहंदी जितनी गहरी, प्यार उतना ही गहरा!",
+        "en": "The darker the mehendi, the deeper the love."
+      }
+    },
+    {
+      "id": "sangeet",
+      "icon": "dholak",
+      "date": "2026-12-10",
+      "colour": "#9B51E0",
+      "name": {
+        "hi": "संगीत",
+        "en": "Sangeet"
+      },
+      "time": {
+        "hi": "शाम 7:30 बजे",
+        "en": "7:30 PM"
+      },
+      "dress": {
+        "hi": "इंडो-वेस्टर्न",
+        "en": "Indo-western"
+      },
+      "tags": [
+        {
+          "hi": "DJ",
+          "en": "DJ"
+        },
+        {
+          "hi": "डांस फ़्लोर",
+          "en": "Dance floor"
+        }
+      ],
+      "fun": {
+        "hi": "ढोलक तैयार है, बस आपके ठुमकों का इंतज़ार!",
+        "en": "The dholak is ready and waiting for your moves!"
+      }
+    },
+    {
+      "id": "wedding",
+      "icon": "mandap",
+      "date": "2026-12-11",
+      "colour": "#C0392B",
+      "name": {
+        "hi": "शुभ विवाह",
+        "en": "Wedding"
+      },
+      "time": {
+        "hi": "शाम 7:00 बजे",
+        "en": "7:00 PM"
+      },
+      "dress": {
+        "hi": "पारंपरिक",
+        "en": "Traditional"
+      },
+      "tags": [
+        {
+          "hi": "बारात",
+          "en": "Baraat"
+        },
+        {
+          "hi": "फेरे",
+          "en": "Pheras"
+        }
+      ],
+      "fun": {
+        "hi": "सात फेरों की शुभ घड़ी, समय पर ज़रूर पधारिए!",
+        "en": "Seven vows, one big moment. Please be on time!"
+      }
+    },
+    {
+      "id": "reception",
+      "icon": "chandelier",
+      "date": "2026-12-12",
+      "colour": "#1F3A5F",
+      "name": {
+        "hi": "प्रीतिभोज",
+        "en": "Reception"
+      },
+      "time": {
+        "hi": "रात 8:00 बजे",
+        "en": "8:00 PM"
+      },
+      "dress": {
+        "hi": "शाम का फ़ॉर्मल",
+        "en": "Evening formal"
+      },
+      "tags": [
+        {
+          "hi": "शुद्ध शाकाहारी",
+          "en": "Pure veg"
+        },
+        {
+          "hi": "फ़ोटो बूथ",
+          "en": "Photo booth"
+        }
+      ],
+      "fun": {
+        "hi": "नई जोड़ी को आशीर्वाद दीजिए, फिर दावत का मज़ा!",
+        "en": "Bless the newlyweds, then enjoy the feast!"
+      }
+    }
+  ],
+  "greetings": {
+    "gupta": {
+      "hi": "प्रिय गुप्ता जी",
+      "en": "Dear Gupta ji"
+    },
+    "mehta": {
+      "hi": "प्रिय मेहता परिवार",
+      "en": "Dear Mehta family"
+    }
+  },
+  "defaultGreeting": {
+    "hi": "आपके लिए एक ख़ास न्योता",
+    "en": "A special invitation, just for you"
+  },
+  "whatsapp": {
+    "number": "",
+    "text": {
+      "hi": "Namaste! Rohan aur Meera ki shaadi ka invite mil gaya. Dher saari shubhkamnayein!",
+      "en": "Namaste! I received the invite for Rohan and Meera's wedding. Heartiest congratulations and lots of love!"
+    }
+  },
+  "blessings": [
+    {
+      "who": {
+        "hi": "बुआ जी",
+        "en": "Bua ji"
+      },
+      "text": {
+        "hi": "ख़ूब ख़ुश रहो दोनों!",
+        "en": "Stay happy, both of you!"
+      }
+    },
+    {
+      "who": {
+        "hi": "नानी",
+        "en": "Nani"
+      },
+      "text": {
+        "hi": "जोड़ी सलामत रहे।",
+        "en": "May you both always be blessed."
+      }
+    },
+    {
+      "who": {
+        "hi": "कॉलेज के दोस्त",
+        "en": "College friends"
+      },
+      "text": {
+        "hi": "संगीत में मिलते हैं!",
+        "en": "See you at the sangeet!"
+      }
+    }
+  ],
+  "gallery": [
+    {
+      "photo": "walk",
+      "cap": {
+        "hi": "महल की सैर",
+        "en": "A palace stroll"
+      },
+      "alt": {
+        "hi": "रोहन और मीरा महल के गलियारे में",
+        "en": "Rohan and Meera walking in a palace corridor"
+      }
+    },
+    {
+      "photo": "haldi",
+      "cap": {
+        "hi": "हल्दी की मस्ती",
+        "en": "Haldi fun"
+      },
+      "alt": {
+        "hi": "हल्दी की रस्म में रोहन और मीरा",
+        "en": "Rohan and Meera at the haldi"
+      }
+    }
+  ],
+  "game": {
+    "photo": "mehendi",
+    "spot": {
+      "x": 66.4,
+      "y": 48.5
+    },
+    "ring": 6.7
+  },
+  "options": {
+    "dateVariant": "dial",
+    "moments": "windows",
+    "game": true,
+    "map": "baraat",
+    "dialLine": "pandit",
+    "cardStyle": "paper",
+    "shutters": "sage",
+    "music": "shagun"
+  },
+  "photos": {
+    "portrait": "photos/portrait.webp",
+    "walk": "photos/walk.webp",
+    "haldi": "photos/haldi.webp",
+    "mehendi": "photos/mehendi.webp"
+  }
+}
